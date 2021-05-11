@@ -1,0 +1,23 @@
+Welcome to the HWHL wiki!
+
+# Table of Contents
+
+## Good Reads
+
+- [Effective Engineer Notes](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
+- [Trunk-based Development](https://cloud.google.com/solutions/devops/devops-tech-trunk-based-development)
+- [Occam's Razor](https://en.wikipedia.org/wiki/Occam%27s_razor)
+
+## Good Tools
+
+- [Typora Markdown Editor](https://typora.io/)
+
+## Database Design
+
+- [Naming Convention]()
+
+## Engineering Notes
+
+- [Git Branch Naming]()
+- [Pull Request]()
+- [CICD]()
