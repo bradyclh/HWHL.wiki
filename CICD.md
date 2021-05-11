@@ -1,7 +1,7 @@
 The CICD would separate few parts: `lint, test, staging, and production`。
 
-## Testing
-Example: `test.yml`
+## linting
+Example: `lint.yml`
 ```
 name: CI
 on:
