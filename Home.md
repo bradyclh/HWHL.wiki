@@ -19,5 +19,5 @@ Welcome to the HWHL wiki!
 ## Engineering Notes
 
 - [Git Branch Naming](https://github.com/bradyclh/HWHL/wiki/Git-Branch-Naming)
-- [Pull Request]()
+- [Pull Request](https://github.com/bradyclh/HWHL/wiki/Pull-Request)
 - [CICD]()
