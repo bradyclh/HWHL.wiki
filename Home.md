@@ -14,7 +14,7 @@ Welcome to the HWHL wiki!
 
 ## Database Design
 
-- [Naming Convention]()
+- [Naming Convention](https://github.com/bradyclh/HWHL/wiki/naming-convention)
 
 ## Engineering Notes
 
