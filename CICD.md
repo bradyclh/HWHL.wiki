@@ -33,7 +33,7 @@ jobs:
 ```
 
 ## Staging
-Example: `staging.yml`
+Example: `staging.yml` for AWS
 ```
 name: CD Staging
 
